@@ -98,10 +98,10 @@ ed_row <- function(m, type) {
 ic50_summary <- function(d, m) {
   mx <- max(d$conc); mn <- min(d$conc[d$conc > 0])
   top_mean <- mean(d$viability[d$conc == mx])
-  # bracket: neighbouring tested concentrations on either side of the first crossing below 50%
-  cm <- d |> filter(conc > 0) |> group_by(conc) |> summarise(v = mean(viability), .groups = "drop") |> arrange(desc(conc))
+  # bracket: tested concentrations either side of the first crossing below 50% (ascending conc)
+  cm <- d |> filter(conc > 0) |> group_by(conc) |> summarise(v = mean(viability), .groups = "drop") |> arrange(conc)
   k <- which(cm$v <= 50)
-  bracket <- if (length(k) && min(k) > 1) sprintf("%s-%s", signif(cm$conc[min(k)], 4), signif(cm$conc[min(k) - 1], 4)) else NA_character_
+  bracket <- if (length(k) && min(k) > 1) sprintf("%s-%s", signif(cm$conc[min(k) - 1], 4), signif(cm$conc[min(k)], 4)) else NA_character_
   base <- tibble(max_conc = mx, min_conc = mn, viability_at_max_conc = top_mean, bracket_conc = bracket)
   empty <- rep(NA_real_, 4)
   rel <- if (is.null(m)) empty else ed_row(m, "relative")
