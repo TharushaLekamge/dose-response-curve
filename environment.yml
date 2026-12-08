@@ -1,0 +1,10 @@
+name: dose-r
+channels: [conda-forge]
+dependencies:
+  - r-base
+  - r-readxl
+  - r-drc
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-readr
