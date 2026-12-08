@@ -20,3 +20,4 @@ Outputs go to `outputs/`, named `<analysis>_<name>_<YYYY-MM-DD>.<ext>`.
 | 05_selectivity_index | IC50(normal)/IC50(KAIMRC1), with lower bounds when not reached |
 | 06_comparisons | pairwise IC50 ratios, ANOVA/Tukey by cell line, curve F-tests, interpolated IC50 |
 | 07_plots | curves, IC50 plot, SI plot, viability heatmap |
+| 08_inhibition_curves | % inhibition (100 - viability) vs log10 concentration |
