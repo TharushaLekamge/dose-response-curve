@@ -1,0 +1,4 @@
+plant_results.xlsx
+*.xlsx
+.Rhistory
+.RData
