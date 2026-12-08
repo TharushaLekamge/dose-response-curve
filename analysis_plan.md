@@ -29,11 +29,13 @@
 - Doxorubicin and mitoxantrone strongly affect cell metabolism, which may shift ATP readings.
 - Some plant-fraction signals exceed the control (~1.7-2.0 vs ~1.4-1.6). Flag any point above 100% as possible real stimulation or assay interference rather than assuming noise.
 
-## Data issues to resolve
-- **Concentration order:** rows are not monotonic. The last rows of each block break the dilution series (e.g. 0.1736 followed by 8.68, 4.34, then 0), which looks like an appended higher dilution series. Sort by concentration before fitting.
-- **Missing control:** plant blocks have no 0 µg/ml control row, so % viability needs a control from elsewhere.
-- **Plateau:** several plant series stay flat or rise with dose and may never reach 50% inhibition.
-- **Outliers:** isolated wells look off, e.g. Ethyl Acetate Vero 2.40 at 100 µg/ml; Mitoxantrone Vero replicates at 22 µg/ml (0.61, 0.35, 0.67).
+## Data issues (revised after running the analysis)
+- **Concentration order is fine.** An earlier note claimed the dilution series was out of order; that was a display artefact (scientific notation such as 8.68E-2 was truncated). Concentrations are monotonic two-fold series.
+- **All three cell lines are present for every plant fraction** (earlier note said only Vero was confirmed).
+- **No 0 ug/ml control for the plant fractions.** The reference (100%) is the mean of the 2 lowest concentrations (`N_LOW_REF` in `R/common.R`).
+- **Duplicated values:** the KAIMRC1 control triplet is identical for doxorubicin and mitoxantrone; the MCF-10A triplet 0.8128/0.8223/0.9588 appears as both the doxorubicin control and the lowest ethyl acetate concentration (outputs/02_duplicated_triplets_qc).
+- **Plateau:** several fractions never reach 50% viability in some cell lines (IC50 reported as "> max tested").
+- **Noisy wells:** see outputs/02_replicate_stats (CV > 20% and replicate outlier flags).
 
 ## Open questions
 - Is Vero part of this study, or is it leftover/extra data? Which cell lines were tested with the plant fractions?
