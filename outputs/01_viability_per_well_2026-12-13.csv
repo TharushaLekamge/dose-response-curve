@@ -1,0 +1,541 @@
+"compound","cell_line","conc","replicate","signal","dilution_step","reference","reference_type","viability"
+"Doxorubicin","Vero",54.352,1,0.3419,1,1.5261,"untreated control (0 ug/ml)",22.4035122206933
+"Doxorubicin","Vero",54.352,2,0.3044,1,1.5261,"untreated control (0 ug/ml)",19.9462682655134
+"Doxorubicin","Vero",54.352,3,0.3548,1,1.5261,"untreated control (0 ug/ml)",23.2488041412751
+"Doxorubicin","Vero",27.176,1,0.3928,2,1.5261,"untreated control (0 ug/ml)",25.7388113491907
+"Doxorubicin","Vero",27.176,2,0.3389,2,1.5261,"untreated control (0 ug/ml)",22.2069327042789
+"Doxorubicin","Vero",27.176,3,0.3835,2,1.5261,"untreated control (0 ug/ml)",25.1294148483061
+"Doxorubicin","Vero",13.588,1,0.4571,3,1.5261,"untreated control (0 ug/ml)",29.9521656510058
+"Doxorubicin","Vero",13.588,2,0.3155,3,1.5261,"untreated control (0 ug/ml)",20.6736124762466
+"Doxorubicin","Vero",13.588,3,0.3717,3,1.5261,"untreated control (0 ug/ml)",24.3562020837429
+"Doxorubicin","Vero",6.794,1,0.4632,4,1.5261,"untreated control (0 ug/ml)",30.3518773343818
+"Doxorubicin","Vero",6.794,2,0.4332,4,1.5261,"untreated control (0 ug/ml)",28.3860821702379
+"Doxorubicin","Vero",6.794,3,0.5169,4,1.5261,"untreated control (0 ug/ml)",33.8706506781993
+"Doxorubicin","Vero",3.397,1,0.6141,5,1.5261,"untreated control (0 ug/ml)",40.2398270100256
+"Doxorubicin","Vero",3.397,2,0.6323,5,1.5261,"untreated control (0 ug/ml)",41.4324094096062
+"Doxorubicin","Vero",3.397,3,0.6228,5,1.5261,"untreated control (0 ug/ml)",40.8099076076273
+"Doxorubicin","Vero",1.6985,1,0.7579,6,1.5261,"untreated control (0 ug/ml)",49.662538496822
+"Doxorubicin","Vero",1.6985,2,0.7758,6,1.5261,"untreated control (0 ug/ml)",50.8354629447612
+"Doxorubicin","Vero",1.6985,3,0.7821,6,1.5261,"untreated control (0 ug/ml)",51.2482799292314
+"Doxorubicin","Vero",0.84925,1,1.0786,7,1.5261,"untreated control (0 ug/ml)",70.6768888015202
+"Doxorubicin","Vero",0.84925,2,1.0026,7,1.5261,"untreated control (0 ug/ml)",65.696874385689
+"Doxorubicin","Vero",0.84925,3,1.15,7,1.5261,"untreated control (0 ug/ml)",75.3554812921827
+"Doxorubicin","Vero",0.424625,1,0.9721,8,1.5261,"untreated control (0 ug/ml)",63.6983159688094
+"Doxorubicin","Vero",0.424625,2,1.1105,8,1.5261,"untreated control (0 ug/ml)",72.7671843260599
+"Doxorubicin","Vero",0.424625,3,1.193,8,1.5261,"untreated control (0 ug/ml)",78.1731210274556
+"Doxorubicin","Vero",0.212313,1,1.3983,9,1.5261,"untreated control (0 ug/ml)",91.625712600747
+"Doxorubicin","Vero",0.212313,2,1.3985,9,1.5261,"untreated control (0 ug/ml)",91.6388179018413
+"Doxorubicin","Vero",0.212313,3,1.3235,9,1.5261,"untreated control (0 ug/ml)",86.7243299914816
+"Doxorubicin","Vero",0.106156,1,1.5684,10,1.5261,"untreated control (0 ug/ml)",102.771771181443
+"Doxorubicin","Vero",0.106156,2,1.5643,10,1.5261,"untreated control (0 ug/ml)",102.50311250901
+"Doxorubicin","Vero",0.106156,3,1.3294,10,1.5261,"untreated control (0 ug/ml)",87.1109363737632
+"Doxorubicin","Vero",0.053078,1,1.6806,11,1.5261,"untreated control (0 ug/ml)",110.123845095341
+"Doxorubicin","Vero",0.053078,2,1.3285,11,1.5261,"untreated control (0 ug/ml)",87.0519625188389
+"Doxorubicin","Vero",0.053078,3,1.2383,11,1.5261,"untreated control (0 ug/ml)",81.1414717253129
+"Doxorubicin","Vero",0,1,1.4404,12,1.5261,"untreated control (0 ug/ml)",94.3843784810956
+"Doxorubicin","Vero",0,2,1.683,12,1.5261,"untreated control (0 ug/ml)",110.281108708473
+"Doxorubicin","Vero",0,3,1.4549,12,1.5261,"untreated control (0 ug/ml)",95.3345128104318
+"Doxorubicin","KAIMRC1",54.352,1,0.1945,1,1.04583333333333,"untreated control (0 ug/ml)",18.597609561753
+"Doxorubicin","KAIMRC1",54.352,2,0.2063,1,1.04583333333333,"untreated control (0 ug/ml)",19.7258964143426
+"Doxorubicin","KAIMRC1",54.352,3,0.2348,1,1.04583333333333,"untreated control (0 ug/ml)",22.4509960159363
+"Doxorubicin","KAIMRC1",27.176,1,0.136,2,1.04583333333333,"untreated control (0 ug/ml)",13.003984063745
+"Doxorubicin","KAIMRC1",27.176,2,0.1656,2,1.04583333333333,"untreated control (0 ug/ml)",15.8342629482072
+"Doxorubicin","KAIMRC1",27.176,3,0.1719,2,1.04583333333333,"untreated control (0 ug/ml)",16.4366533864542
+"Doxorubicin","KAIMRC1",13.588,1,0.1238,3,1.04583333333333,"untreated control (0 ug/ml)",11.8374501992032
+"Doxorubicin","KAIMRC1",13.588,2,0.1131,3,1.04583333333333,"untreated control (0 ug/ml)",10.8143426294821
+"Doxorubicin","KAIMRC1",13.588,3,0.1344,3,1.04583333333333,"untreated control (0 ug/ml)",12.8509960159363
+"Doxorubicin","KAIMRC1",6.794,1,0.1585,4,1.04583333333333,"untreated control (0 ug/ml)",15.1553784860558
+"Doxorubicin","KAIMRC1",6.794,2,0.1324,4,1.04583333333333,"untreated control (0 ug/ml)",12.6597609561753
+"Doxorubicin","KAIMRC1",6.794,3,0.144,4,1.04583333333333,"untreated control (0 ug/ml)",13.7689243027888
+"Doxorubicin","KAIMRC1",3.397,1,0.2021,5,1.04583333333333,"untreated control (0 ug/ml)",19.3243027888446
+"Doxorubicin","KAIMRC1",3.397,2,0.2349,5,1.04583333333333,"untreated control (0 ug/ml)",22.4605577689243
+"Doxorubicin","KAIMRC1",3.397,3,0.2209,5,1.04583333333333,"untreated control (0 ug/ml)",21.1219123505976
+"Doxorubicin","KAIMRC1",1.6985,1,0.4965,6,1.04583333333333,"untreated control (0 ug/ml)",47.4741035856574
+"Doxorubicin","KAIMRC1",1.6985,2,0.5554,6,1.04583333333333,"untreated control (0 ug/ml)",53.1059760956175
+"Doxorubicin","KAIMRC1",1.6985,3,0.5552,6,1.04583333333333,"untreated control (0 ug/ml)",53.0868525896414
+"Doxorubicin","KAIMRC1",0.84925,1,0.6894,7,1.04583333333333,"untreated control (0 ug/ml)",65.9187250996016
+"Doxorubicin","KAIMRC1",0.84925,2,0.6225,7,1.04583333333333,"untreated control (0 ug/ml)",59.5219123505976
+"Doxorubicin","KAIMRC1",0.84925,3,0.6034,7,1.04583333333333,"untreated control (0 ug/ml)",57.6956175298805
+"Doxorubicin","KAIMRC1",0.424625,1,0.998,8,1.04583333333333,"untreated control (0 ug/ml)",95.4262948207171
+"Doxorubicin","KAIMRC1",0.424625,2,0.8475,8,1.04583333333333,"untreated control (0 ug/ml)",81.0358565737052
+"Doxorubicin","KAIMRC1",0.424625,3,0.8769,8,1.04583333333333,"untreated control (0 ug/ml)",83.8470119521912
+"Doxorubicin","KAIMRC1",0.212313,1,1.0134,9,1.04583333333333,"untreated control (0 ug/ml)",96.8988047808765
+"Doxorubicin","KAIMRC1",0.212313,2,1.0212,9,1.04583333333333,"untreated control (0 ug/ml)",97.6446215139442
+"Doxorubicin","KAIMRC1",0.212313,3,0.9342,9,1.04583333333333,"untreated control (0 ug/ml)",89.3258964143426
+"Doxorubicin","KAIMRC1",0.106156,1,1.1159,10,1.04583333333333,"untreated control (0 ug/ml)",106.699601593625
+"Doxorubicin","KAIMRC1",0.106156,2,1.0429,10,1.04583333333333,"untreated control (0 ug/ml)",99.7195219123506
+"Doxorubicin","KAIMRC1",0.106156,3,1.0314,10,1.04583333333333,"untreated control (0 ug/ml)",98.6199203187251
+"Doxorubicin","KAIMRC1",0.053078,1,1.1772,11,1.04583333333333,"untreated control (0 ug/ml)",112.560956175299
+"Doxorubicin","KAIMRC1",0.053078,2,0.9444,11,1.04583333333333,"untreated control (0 ug/ml)",90.3011952191235
+"Doxorubicin","KAIMRC1",0.053078,3,1.1678,11,1.04583333333333,"untreated control (0 ug/ml)",111.662151394422
+"Doxorubicin","KAIMRC1",0,1,1.1377,12,1.04583333333333,"untreated control (0 ug/ml)",108.78406374502
+"Doxorubicin","KAIMRC1",0,2,0.9898,12,1.04583333333333,"untreated control (0 ug/ml)",94.6422310756972
+"Doxorubicin","KAIMRC1",0,3,1.01,12,1.04583333333333,"untreated control (0 ug/ml)",96.5737051792829
+"Doxorubicin","MCF-10A",54.352,1,0.1646,1,0.864633333333333,"untreated control (0 ug/ml)",19.0369713558734
+"Doxorubicin","MCF-10A",54.352,2,0.1845,1,0.864633333333333,"untreated control (0 ug/ml)",21.3385250009638
+"Doxorubicin","MCF-10A",54.352,3,0.1545,1,0.864633333333333,"untreated control (0 ug/ml)",17.8688461390185
+"Doxorubicin","MCF-10A",27.176,1,0.1598,2,0.864633333333333,"untreated control (0 ug/ml)",18.4818227379621
+"Doxorubicin","MCF-10A",27.176,2,0.1599,2,0.864633333333333,"untreated control (0 ug/ml)",18.4933883341686
+"Doxorubicin","MCF-10A",27.176,3,0.1689,2,0.864633333333333,"untreated control (0 ug/ml)",19.5342919927522
+"Doxorubicin","MCF-10A",13.588,1,0.1751,3,0.864633333333333,"untreated control (0 ug/ml)",20.2513589575543
+"Doxorubicin","MCF-10A",13.588,2,0.1668,3,0.864633333333333,"untreated control (0 ug/ml)",19.2914144724161
+"Doxorubicin","MCF-10A",13.588,3,0.1513,3,0.864633333333333,"untreated control (0 ug/ml)",17.498747060411
+"Doxorubicin","MCF-10A",6.794,1,0.1598,4,0.864633333333333,"untreated control (0 ug/ml)",18.4818227379621
+"Doxorubicin","MCF-10A",6.794,2,0.1466,4,0.864633333333333,"untreated control (0 ug/ml)",16.9551640387062
+"Doxorubicin","MCF-10A",6.794,3,0.2125,4,0.864633333333333,"untreated control (0 ug/ml)",24.5768919387794
+"Doxorubicin","MCF-10A",3.397,1,0.1743,5,0.864633333333333,"untreated control (0 ug/ml)",20.1588341879024
+"Doxorubicin","MCF-10A",3.397,2,0.1738,5,0.864633333333333,"untreated control (0 ug/ml)",20.10100620687
+"Doxorubicin","MCF-10A",3.397,3,0.2028,5,0.864633333333333,"untreated control (0 ug/ml)",23.4550291067505
+"Doxorubicin","MCF-10A",1.6985,1,0.1558,6,0.864633333333333,"untreated control (0 ug/ml)",18.0191988897028
+"Doxorubicin","MCF-10A",1.6985,2,0.1805,6,0.864633333333333,"untreated control (0 ug/ml)",20.8759011527044
+"Doxorubicin","MCF-10A",1.6985,3,0.2045,6,0.864633333333333,"untreated control (0 ug/ml)",23.6516442422607
+"Doxorubicin","MCF-10A",0.84925,1,0.4492,7,0.864633333333333,"untreated control (0 ug/ml)",51.9526581595281
+"Doxorubicin","MCF-10A",0.84925,2,0.6999,7,0.864633333333333,"untreated control (0 ug/ml)",80.9476078491846
+"Doxorubicin","MCF-10A",0.84925,3,0.5637,7,0.864633333333333,"untreated control (0 ug/ml)",65.1952658159528
+"Doxorubicin","MCF-10A",0.424625,1,0.6674,8,0.864633333333333,"untreated control (0 ug/ml)",77.1887890820772
+"Doxorubicin","MCF-10A",0.424625,2,0.7128,8,0.864633333333333,"untreated control (0 ug/ml)",82.4395697598211
+"Doxorubicin","MCF-10A",0.424625,3,0.7125,8,0.864633333333333,"untreated control (0 ug/ml)",82.4048729712017
+"Doxorubicin","MCF-10A",0.212313,1,0.7727,9,0.864633333333333,"untreated control (0 ug/ml)",89.3673618875053
+"Doxorubicin","MCF-10A",0.212313,2,0.7728,9,0.864633333333333,"untreated control (0 ug/ml)",89.3789274837118
+"Doxorubicin","MCF-10A",0.212313,3,0.7986,9,0.864633333333333,"untreated control (0 ug/ml)",92.3628513049848
+"Doxorubicin","MCF-10A",0.106156,1,0.8207,10,0.864633333333333,"untreated control (0 ug/ml)",94.9188480666178
+"Doxorubicin","MCF-10A",0.106156,2,0.7883,10,0.864633333333333,"untreated control (0 ug/ml)",91.1715948957169
+"Doxorubicin","MCF-10A",0.106156,3,0.8077,10,0.864633333333333,"untreated control (0 ug/ml)",93.4153205597749
+"Doxorubicin","MCF-10A",0.053078,1,0.8355,11,0.864633333333333,"untreated control (0 ug/ml)",96.6305563051775
+"Doxorubicin","MCF-10A",0.053078,2,0.7587,11,0.864633333333333,"untreated control (0 ug/ml)",87.7481784185975
+"Doxorubicin","MCF-10A",0.053078,3,0.8074,11,0.864633333333333,"untreated control (0 ug/ml)",93.3806237711554
+"Doxorubicin","MCF-10A",0,1,0.8128,12,0.864633333333333,"untreated control (0 ug/ml)",94.0051659663056
+"Doxorubicin","MCF-10A",0,2,0.8223,12,0.864633333333333,"untreated control (0 ug/ml)",95.1038976059216
+"Doxorubicin","MCF-10A",0,3,0.9588,12,0.864633333333333,"untreated control (0 ug/ml)",110.890936427773
+"Mitoxantrone","Vero",44.4481,1,0.5567,1,1.98516666666667,"untreated control (0 ug/ml)",28.0429854756108
+"Mitoxantrone","Vero",44.4481,2,0.4919,1,1.98516666666667,"untreated control (0 ug/ml)",24.7787759214172
+"Mitoxantrone","Vero",44.4481,3,0.5418,1,1.98516666666667,"untreated control (0 ug/ml)",27.2924187725632
+"Mitoxantrone","Vero",22.22405,1,0.6091,2,1.98516666666667,"untreated control (0 ug/ml)",30.6825623373352
+"Mitoxantrone","Vero",22.22405,2,0.3523,2,1.98516666666667,"untreated control (0 ug/ml)",17.7466207707161
+"Mitoxantrone","Vero",22.22405,3,0.6725,2,1.98516666666667,"untreated control (0 ug/ml)",33.8762488456049
+"Mitoxantrone","Vero",11.11203,1,0.7508,3,1.98516666666667,"untreated control (0 ug/ml)",37.8205020569222
+"Mitoxantrone","Vero",11.11203,2,0.3548,3,1.98516666666667,"untreated control (0 ug/ml)",17.8725547812946
+"Mitoxantrone","Vero",11.11203,3,0.5534,3,1.98516666666667,"untreated control (0 ug/ml)",27.8767525816472
+"Mitoxantrone","Vero",5.556013,1,1.0591,4,1.98516666666667,"untreated control (0 ug/ml)",53.3506842414575
+"Mitoxantrone","Vero",5.556013,2,1.1241,4,1.98516666666667,"untreated control (0 ug/ml)",56.6249685164974
+"Mitoxantrone","Vero",5.556013,3,1.0523,4,1.98516666666667,"untreated control (0 ug/ml)",53.0081437326841
+"Mitoxantrone","Vero",2.778006,1,1.3349,5,1.98516666666667,"untreated control (0 ug/ml)",67.2437242884728
+"Mitoxantrone","Vero",2.778006,2,1.4048,5,1.98516666666667,"untreated control (0 ug/ml)",70.7648392242465
+"Mitoxantrone","Vero",2.778006,3,1.6088,5,1.98516666666667,"untreated control (0 ug/ml)",81.0410544874486
+"Mitoxantrone","Vero",1.389003,1,1.4138,6,1.98516666666667,"untreated control (0 ug/ml)",71.2182016623289
+"Mitoxantrone","Vero",1.389003,2,1.394,6,1.98516666666667,"untreated control (0 ug/ml)",70.2208042985476
+"Mitoxantrone","Vero",1.389003,3,1.5672,6,1.98516666666667,"untreated control (0 ug/ml)",78.9455125514231
+"Mitoxantrone","Vero",0.694502,1,1.6427,7,1.98516666666667,"untreated control (0 ug/ml)",82.7487196708925
+"Mitoxantrone","Vero",0.694502,2,1.4442,7,1.98516666666667,"untreated control (0 ug/ml)",72.749559230963
+"Mitoxantrone","Vero",0.694502,3,1.484,7,1.98516666666667,"untreated control (0 ug/ml)",74.754428679372
+"Mitoxantrone","Vero",0.347251,1,1.4896,8,1.98516666666667,"untreated control (0 ug/ml)",75.0365208630678
+"Mitoxantrone","Vero",0.347251,2,1.5819,8,1.98516666666667,"untreated control (0 ug/ml)",79.6860045336244
+"Mitoxantrone","Vero",0.347251,3,1.7834,8,1.98516666666667,"untreated control (0 ug/ml)",89.836285786248
+"Mitoxantrone","Vero",0.173625,1,1.9609,9,1.98516666666667,"untreated control (0 ug/ml)",98.7776005373184
+"Mitoxantrone","Vero",0.173625,2,1.6342,9,1.98516666666667,"untreated control (0 ug/ml)",82.3205440349257
+"Mitoxantrone","Vero",0.173625,3,1.7844,9,1.98516666666667,"untreated control (0 ug/ml)",89.8866593904794
+"Mitoxantrone","Vero",0.086813,1,1.8997,10,1.98516666666667,"untreated control (0 ug/ml)",95.6947359583578
+"Mitoxantrone","Vero",0.086813,2,1.9126,10,1.98516666666667,"untreated control (0 ug/ml)",96.3445554529427
+"Mitoxantrone","Vero",0.086813,3,1.7757,10,1.98516666666667,"untreated control (0 ug/ml)",89.4484090336664
+"Mitoxantrone","Vero",0.043406,1,2.1026,11,1.98516666666667,"untreated control (0 ug/ml)",105.915540256905
+"Mitoxantrone","Vero",0.043406,2,1.8201,11,1.98516666666667,"untreated control (0 ug/ml)",91.6849970615397
+"Mitoxantrone","Vero",0.043406,3,1.9282,11,1.98516666666667,"untreated control (0 ug/ml)",97.1303836789522
+"Mitoxantrone","Vero",0,1,2.0902,12,1.98516666666667,"untreated control (0 ug/ml)",105.290907564436
+"Mitoxantrone","Vero",0,2,2.0767,12,1.98516666666667,"untreated control (0 ug/ml)",104.610863907313
+"Mitoxantrone","Vero",0,3,1.7886,12,1.98516666666667,"untreated control (0 ug/ml)",90.0982285282512
+"Mitoxantrone","KAIMRC1",44.4481,1,0.1805,1,1.04583333333333,"untreated control (0 ug/ml)",17.2589641434263
+"Mitoxantrone","KAIMRC1",44.4481,2,0.17,1,1.04583333333333,"untreated control (0 ug/ml)",16.2549800796813
+"Mitoxantrone","KAIMRC1",44.4481,3,0.2556,1,1.04583333333333,"untreated control (0 ug/ml)",24.4398406374502
+"Mitoxantrone","KAIMRC1",22.22405,1,0.4,2,1.04583333333333,"untreated control (0 ug/ml)",38.2470119521912
+"Mitoxantrone","KAIMRC1",22.22405,2,0.1669,2,1.04583333333333,"untreated control (0 ug/ml)",15.9585657370518
+"Mitoxantrone","KAIMRC1",22.22405,3,0.4124,2,1.04583333333333,"untreated control (0 ug/ml)",39.4326693227092
+"Mitoxantrone","KAIMRC1",11.11203,1,0.5534,3,1.04583333333333,"untreated control (0 ug/ml)",52.9147410358566
+"Mitoxantrone","KAIMRC1",11.11203,2,0.2775,3,1.04583333333333,"untreated control (0 ug/ml)",26.5338645418327
+"Mitoxantrone","KAIMRC1",11.11203,3,0.3859,3,1.04583333333333,"untreated control (0 ug/ml)",36.8988047808765
+"Mitoxantrone","KAIMRC1",5.556013,1,0.275,4,1.04583333333333,"untreated control (0 ug/ml)",26.2948207171315
+"Mitoxantrone","KAIMRC1",5.556013,2,0.5834,4,1.04583333333333,"untreated control (0 ug/ml)",55.7832669322709
+"Mitoxantrone","KAIMRC1",5.556013,3,0.3562,4,1.04583333333333,"untreated control (0 ug/ml)",34.0589641434263
+"Mitoxantrone","KAIMRC1",2.778006,1,0.5365,5,1.04583333333333,"untreated control (0 ug/ml)",51.2988047808765
+"Mitoxantrone","KAIMRC1",2.778006,2,0.6504,5,1.04583333333333,"untreated control (0 ug/ml)",62.1896414342629
+"Mitoxantrone","KAIMRC1",2.778006,3,0.5016,5,1.04583333333333,"untreated control (0 ug/ml)",47.9617529880478
+"Mitoxantrone","KAIMRC1",1.389003,1,0.5417,6,1.04583333333333,"untreated control (0 ug/ml)",51.796015936255
+"Mitoxantrone","KAIMRC1",1.389003,2,0.5152,6,1.04583333333333,"untreated control (0 ug/ml)",49.2621513944223
+"Mitoxantrone","KAIMRC1",1.389003,3,0.5224,6,1.04583333333333,"untreated control (0 ug/ml)",49.9505976095617
+"Mitoxantrone","KAIMRC1",0.694502,1,0.6473,7,1.04583333333333,"untreated control (0 ug/ml)",61.8932270916335
+"Mitoxantrone","KAIMRC1",0.694502,2,0.6587,7,1.04583333333333,"untreated control (0 ug/ml)",62.9832669322709
+"Mitoxantrone","KAIMRC1",0.694502,3,0.5944,7,1.04583333333333,"untreated control (0 ug/ml)",56.8350597609562
+"Mitoxantrone","KAIMRC1",0.347251,1,0.5471,8,1.04583333333333,"untreated control (0 ug/ml)",52.3123505976096
+"Mitoxantrone","KAIMRC1",0.347251,2,0.5527,8,1.04583333333333,"untreated control (0 ug/ml)",52.8478087649402
+"Mitoxantrone","KAIMRC1",0.347251,3,0.6862,8,1.04583333333333,"untreated control (0 ug/ml)",65.6127490039841
+"Mitoxantrone","KAIMRC1",0.173625,1,0.6685,9,1.04583333333333,"untreated control (0 ug/ml)",63.9203187250996
+"Mitoxantrone","KAIMRC1",0.173625,2,0.7529,9,1.04583333333333,"untreated control (0 ug/ml)",71.990438247012
+"Mitoxantrone","KAIMRC1",0.173625,3,0.8021,9,1.04583333333333,"untreated control (0 ug/ml)",76.6948207171315
+"Mitoxantrone","KAIMRC1",0.086813,1,0.9018,10,1.04583333333333,"untreated control (0 ug/ml)",86.2278884462151
+"Mitoxantrone","KAIMRC1",0.086813,2,0.9959,10,1.04583333333333,"untreated control (0 ug/ml)",95.2254980079681
+"Mitoxantrone","KAIMRC1",0.086813,3,1.0121,10,1.04583333333333,"untreated control (0 ug/ml)",96.7745019920319
+"Mitoxantrone","KAIMRC1",0.043406,1,1.1249,11,1.04583333333333,"untreated control (0 ug/ml)",107.56015936255
+"Mitoxantrone","KAIMRC1",0.043406,2,1.0264,11,1.04583333333333,"untreated control (0 ug/ml)",98.1418326693227
+"Mitoxantrone","KAIMRC1",0.043406,3,1.2401,11,1.04583333333333,"untreated control (0 ug/ml)",118.575298804781
+"Mitoxantrone","KAIMRC1",0,1,1.1377,12,1.04583333333333,"untreated control (0 ug/ml)",108.78406374502
+"Mitoxantrone","KAIMRC1",0,2,0.9898,12,1.04583333333333,"untreated control (0 ug/ml)",94.6422310756972
+"Mitoxantrone","KAIMRC1",0,3,1.01,12,1.04583333333333,"untreated control (0 ug/ml)",96.5737051792829
+"Mitoxantrone","MCF-10A",44.4481,1,0.2051,1,0.7751,"untreated control (0 ug/ml)",26.461101793317
+"Mitoxantrone","MCF-10A",44.4481,2,0.2123,1,0.7751,"untreated control (0 ug/ml)",27.3900141917172
+"Mitoxantrone","MCF-10A",44.4481,3,0.2257,1,0.7751,"untreated control (0 ug/ml)",29.1188233776287
+"Mitoxantrone","MCF-10A",22.22405,1,0.1616,2,0.7751,"untreated control (0 ug/ml)",20.8489227196491
+"Mitoxantrone","MCF-10A",22.22405,2,0.1794,2,0.7751,"untreated control (0 ug/ml)",23.1454005934718
+"Mitoxantrone","MCF-10A",22.22405,3,0.1869,2,0.7751,"untreated control (0 ug/ml)",24.1130176751387
+"Mitoxantrone","MCF-10A",11.11203,1,0.1942,3,0.7751,"untreated control (0 ug/ml)",25.0548316346278
+"Mitoxantrone","MCF-10A",11.11203,2,0.1813,3,0.7751,"untreated control (0 ug/ml)",23.3905302541608
+"Mitoxantrone","MCF-10A",11.11203,3,0.1522,3,0.7751,"untreated control (0 ug/ml)",19.6361759772933
+"Mitoxantrone","MCF-10A",5.556013,1,0.1836,4,0.7751,"untreated control (0 ug/ml)",23.6872661592053
+"Mitoxantrone","MCF-10A",5.556013,2,0.2191,4,0.7751,"untreated control (0 ug/ml)",28.2673203457618
+"Mitoxantrone","MCF-10A",5.556013,3,0.2608,4,0.7751,"untreated control (0 ug/ml)",33.6472713198297
+"Mitoxantrone","MCF-10A",2.778006,1,0.1737,5,0.7751,"untreated control (0 ug/ml)",22.410011611405
+"Mitoxantrone","MCF-10A",2.778006,2,0.1969,5,0.7751,"untreated control (0 ug/ml)",25.4031737840279
+"Mitoxantrone","MCF-10A",2.778006,3,0.2035,5,0.7751,"untreated control (0 ug/ml)",26.2546768158947
+"Mitoxantrone","MCF-10A",1.389003,1,0.4229,6,0.7751,"untreated control (0 ug/ml)",54.5607018449232
+"Mitoxantrone","MCF-10A",1.389003,2,0.4428,6,0.7751,"untreated control (0 ug/ml)",57.1281125016127
+"Mitoxantrone","MCF-10A",1.389003,3,0.4651,6,0.7751,"untreated control (0 ug/ml)",60.0051606244356
+"Mitoxantrone","MCF-10A",0.694502,1,0.5401,7,0.7751,"untreated control (0 ug/ml)",69.6813314411044
+"Mitoxantrone","MCF-10A",0.694502,2,0.6667,7,0.7751,"untreated control (0 ug/ml)",86.0147077796413
+"Mitoxantrone","MCF-10A",0.694502,3,0.5339,7,0.7751,"untreated control (0 ug/ml)",68.8814346535931
+"Mitoxantrone","MCF-10A",0.347251,1,0.5786,8,0.7751,"untreated control (0 ug/ml)",74.6484324603277
+"Mitoxantrone","MCF-10A",0.347251,2,0.5921,8,0.7751,"untreated control (0 ug/ml)",76.3901432073281
+"Mitoxantrone","MCF-10A",0.347251,3,0.5975,8,0.7751,"untreated control (0 ug/ml)",77.0868275061282
+"Mitoxantrone","MCF-10A",0.173625,1,0.5994,9,0.7751,"untreated control (0 ug/ml)",77.3319571668172
+"Mitoxantrone","MCF-10A",0.173625,2,0.5625,9,0.7751,"untreated control (0 ug/ml)",72.5712811250161
+"Mitoxantrone","MCF-10A",0.173625,3,0.6014,9,0.7751,"untreated control (0 ug/ml)",77.589988388595
+"Mitoxantrone","MCF-10A",0.086813,1,0.619,10,0.7751,"untreated control (0 ug/ml)",79.86066314024
+"Mitoxantrone","MCF-10A",0.086813,2,0.5612,10,0.7751,"untreated control (0 ug/ml)",72.4035608308605
+"Mitoxantrone","MCF-10A",0.086813,3,0.6193,10,0.7751,"untreated control (0 ug/ml)",79.8993678235066
+"Mitoxantrone","MCF-10A",0.043406,1,0.6795,11,0.7751,"untreated control (0 ug/ml)",87.6661075990195
+"Mitoxantrone","MCF-10A",0.043406,2,0.6585,11,0.7751,"untreated control (0 ug/ml)",84.9567797703522
+"Mitoxantrone","MCF-10A",0.043406,3,0.713,11,0.7751,"untreated control (0 ug/ml)",91.9881305637982
+"Mitoxantrone","MCF-10A",0,1,0.7304,12,0.7751,"untreated control (0 ug/ml)",94.2330021932654
+"Mitoxantrone","MCF-10A",0,2,0.7304,12,0.7751,"untreated control (0 ug/ml)",94.2330021932654
+"Mitoxantrone","MCF-10A",0,3,0.8645,12,0.7751,"untreated control (0 ug/ml)",111.533995613469
+"Plant Aqueous Fraction","Vero",150,1,1.1631,1,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",61.2491003879303
+"Plant Aqueous Fraction","Vero",150,2,1.6995,1,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",89.4960417068932
+"Plant Aqueous Fraction","Vero",150,3,1.6391,1,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",86.3153644964805
+"Plant Aqueous Fraction","Vero",75,1,1.3957,2,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",73.497867261142
+"Plant Aqueous Fraction","Vero",75,2,1.2871,2,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",67.7789675086451
+"Plant Aqueous Fraction","Vero",75,3,1.4493,2,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",76.3204549842897
+"Plant Aqueous Fraction","Vero",37.5,1,1.8185,3,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",95.7626077340308
+"Plant Aqueous Fraction","Vero",37.5,2,1.6546,3,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",87.1315978865699
+"Plant Aqueous Fraction","Vero",37.5,3,1.5771,3,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",83.0504309361231
+"Plant Aqueous Fraction","Vero",18.75,1,1.7517,4,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",92.2449051238393
+"Plant Aqueous Fraction","Vero",18.75,2,1.4184,4,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",74.6932542259826
+"Plant Aqueous Fraction","Vero",18.75,3,1.3354,4,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",70.3224560726009
+"Plant Aqueous Fraction","Vero",9.375,1,1.7366,5,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",91.4497358212361
+"Plant Aqueous Fraction","Vero",9.375,2,1.6007,5,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",84.2932120978076
+"Plant Aqueous Fraction","Vero",9.375,3,1.6749,5,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",88.2006003264934
+"Plant Aqueous Fraction","Vero",4.6875,1,1.4382,6,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",75.7359265565483
+"Plant Aqueous Fraction","Vero",4.6875,2,1.6424,6,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",86.4891432182415
+"Plant Aqueous Fraction","Vero",4.6875,3,1.5957,6,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",84.0299110042304
+"Plant Aqueous Fraction","Vero",2.34375,1,1.7718,7,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",93.3033755200197
+"Plant Aqueous Fraction","Vero",2.34375,2,1.5662,7,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",82.4764345521248
+"Plant Aqueous Fraction","Vero",2.34375,3,1.4659,7,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",77.194614614966
+"Plant Aqueous Fraction","Vero",1.171875,1,1.6357,8,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",86.136319752848
+"Plant Aqueous Fraction","Vero",1.171875,2,1.6104,8,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",84.8040162193474
+"Plant Aqueous Fraction","Vero",1.171875,3,1.6051,8,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",84.5249170601555
+"Plant Aqueous Fraction","Vero",0.585938,1,1.7989,9,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",94.7304674472081
+"Plant Aqueous Fraction","Vero",0.585938,2,1.6122,9,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",84.8988046130352
+"Plant Aqueous Fraction","Vero",0.585938,3,1.2635,9,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",66.5361863469606
+"Plant Aqueous Fraction","Vero",0.292969,1,1.8189,10,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",95.783671821517
+"Plant Aqueous Fraction","Vero",0.292969,2,1.8415,10,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",96.9737927644859
+"Plant Aqueous Fraction","Vero",0.292969,3,1.6022,10,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",84.3722024258807
+"Plant Aqueous Fraction","Vero",0.146484,1,1.8013,11,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",94.8568519721252
+"Plant Aqueous Fraction","Vero",0.146484,2,1.9162,11,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",100.907511102529
+"Plant Aqueous Fraction","Vero",0.146484,3,1.7638,11,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",92.8820937702961
+"Plant Aqueous Fraction","Vero",0.073242,1,2.0444,12,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",107.658551141849
+"Plant Aqueous Fraction","Vero",0.073242,2,1.927,12,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",101.476241464656
+"Plant Aqueous Fraction","Vero",0.073242,3,1.9411,12,1.89896666666667,"mean of 2 lowest concentrations (no 0 control)",102.218750548544
+"Plant Aqueous Fraction","KAIMRC1",150,1,0.6091,1,1.5038,"mean of 2 lowest concentrations (no 0 control)",40.5040563904775
+"Plant Aqueous Fraction","KAIMRC1",150,2,0.7096,1,1.5038,"mean of 2 lowest concentrations (no 0 control)",47.1871259475994
+"Plant Aqueous Fraction","KAIMRC1",150,3,0.6067,1,1.5038,"mean of 2 lowest concentrations (no 0 control)",40.3444606995611
+"Plant Aqueous Fraction","KAIMRC1",75,1,0.944,2,1.5038,"mean of 2 lowest concentrations (no 0 control)",62.7743050937625
+"Plant Aqueous Fraction","KAIMRC1",75,2,0.8048,2,1.5038,"mean of 2 lowest concentrations (no 0 control)",53.5177550206144
+"Plant Aqueous Fraction","KAIMRC1",75,3,0.8403,2,1.5038,"mean of 2 lowest concentrations (no 0 control)",55.8784412820854
+"Plant Aqueous Fraction","KAIMRC1",37.5,1,1.2688,3,1.5038,"mean of 2 lowest concentrations (no 0 control)",84.3729219311079
+"Plant Aqueous Fraction","KAIMRC1",37.5,2,0.8607,3,1.5038,"mean of 2 lowest concentrations (no 0 control)",57.2350046548743
+"Plant Aqueous Fraction","KAIMRC1",37.5,3,0.9545,3,1.5038,"mean of 2 lowest concentrations (no 0 control)",63.4725362415215
+"Plant Aqueous Fraction","KAIMRC1",18.75,1,1.4286,4,1.5038,"mean of 2 lowest concentrations (no 0 control)",94.9993350179545
+"Plant Aqueous Fraction","KAIMRC1",18.75,2,1.025,4,1.5038,"mean of 2 lowest concentrations (no 0 control)",68.1606596621891
+"Plant Aqueous Fraction","KAIMRC1",18.75,3,0.9648,4,1.5038,"mean of 2 lowest concentrations (no 0 control)",64.1574677483708
+"Plant Aqueous Fraction","KAIMRC1",9.375,1,1.2561,5,1.5038,"mean of 2 lowest concentrations (no 0 control)",83.5283947333422
+"Plant Aqueous Fraction","KAIMRC1",9.375,2,1.2302,5,1.5038,"mean of 2 lowest concentrations (no 0 control)",81.8060912355366
+"Plant Aqueous Fraction","KAIMRC1",9.375,3,1.3195,5,1.5038,"mean of 2 lowest concentrations (no 0 control)",87.7443809017156
+"Plant Aqueous Fraction","KAIMRC1",4.6875,1,1.3663,6,1.5038,"mean of 2 lowest concentrations (no 0 control)",90.8564968745844
+"Plant Aqueous Fraction","KAIMRC1",4.6875,2,1.4034,6,1.5038,"mean of 2 lowest concentrations (no 0 control)",93.3235802633329
+"Plant Aqueous Fraction","KAIMRC1",4.6875,3,1.2948,6,1.5038,"mean of 2 lowest concentrations (no 0 control)",86.1018752493683
+"Plant Aqueous Fraction","KAIMRC1",2.34375,1,1.4977,7,1.5038,"mean of 2 lowest concentrations (no 0 control)",99.5943609522543
+"Plant Aqueous Fraction","KAIMRC1",2.34375,2,1.3147,7,1.5038,"mean of 2 lowest concentrations (no 0 control)",87.425189519883
+"Plant Aqueous Fraction","KAIMRC1",2.34375,3,1.368,7,1.5038,"mean of 2 lowest concentrations (no 0 control)",90.9695438223168
+"Plant Aqueous Fraction","KAIMRC1",1.171875,1,1.649,8,1.5038,"mean of 2 lowest concentrations (no 0 control)",109.655539300439
+"Plant Aqueous Fraction","KAIMRC1",1.171875,2,1.2615,8,1.5038,"mean of 2 lowest concentrations (no 0 control)",83.887485037904
+"Plant Aqueous Fraction","KAIMRC1",1.171875,3,1.3984,8,1.5038,"mean of 2 lowest concentrations (no 0 control)",92.9910892405905
+"Plant Aqueous Fraction","KAIMRC1",0.585938,1,1.3971,9,1.5038,"mean of 2 lowest concentrations (no 0 control)",92.9046415746775
+"Plant Aqueous Fraction","KAIMRC1",0.585938,2,1.3943,9,1.5038,"mean of 2 lowest concentrations (no 0 control)",92.7184466019417
+"Plant Aqueous Fraction","KAIMRC1",0.585938,3,1.4335,9,1.5038,"mean of 2 lowest concentrations (no 0 control)",95.325176220242
+"Plant Aqueous Fraction","KAIMRC1",0.292969,1,1.3584,10,1.5038,"mean of 2 lowest concentrations (no 0 control)",90.3311610586514
+"Plant Aqueous Fraction","KAIMRC1",0.292969,2,1.446,10,1.5038,"mean of 2 lowest concentrations (no 0 control)",96.156403777098
+"Plant Aqueous Fraction","KAIMRC1",0.292969,3,1.4558,10,1.5038,"mean of 2 lowest concentrations (no 0 control)",96.8080861816731
+"Plant Aqueous Fraction","KAIMRC1",0.146484,1,1.4793,11,1.5038,"mean of 2 lowest concentrations (no 0 control)",98.3707939885623
+"Plant Aqueous Fraction","KAIMRC1",0.146484,2,1.3901,11,1.5038,"mean of 2 lowest concentrations (no 0 control)",92.4391541428381
+"Plant Aqueous Fraction","KAIMRC1",0.146484,3,1.5184,11,1.5038,"mean of 2 lowest concentrations (no 0 control)",100.970873786408
+"Plant Aqueous Fraction","KAIMRC1",0.073242,1,1.5918,12,1.5038,"mean of 2 lowest concentrations (no 0 control)",105.851842000266
+"Plant Aqueous Fraction","KAIMRC1",0.073242,2,1.5015,12,1.5038,"mean of 2 lowest concentrations (no 0 control)",99.8470541295385
+"Plant Aqueous Fraction","KAIMRC1",0.073242,3,1.5417,12,1.5038,"mean of 2 lowest concentrations (no 0 control)",102.520281952387
+"Plant Aqueous Fraction","MCF-10A",150,1,0.7693,1,0.81675,"mean of 2 lowest concentrations (no 0 control)",94.1903887358433
+"Plant Aqueous Fraction","MCF-10A",150,2,0.7566,1,0.81675,"mean of 2 lowest concentrations (no 0 control)",92.6354453627181
+"Plant Aqueous Fraction","MCF-10A",150,3,0.7468,1,0.81675,"mean of 2 lowest concentrations (no 0 control)",91.4355677992042
+"Plant Aqueous Fraction","MCF-10A",75,1,0.7409,2,0.81675,"mean of 2 lowest concentrations (no 0 control)",90.7131925313743
+"Plant Aqueous Fraction","MCF-10A",75,2,0.7586,2,0.81675,"mean of 2 lowest concentrations (no 0 control)",92.8803183348638
+"Plant Aqueous Fraction","MCF-10A",75,3,0.7335,2,0.81675,"mean of 2 lowest concentrations (no 0 control)",89.8071625344353
+"Plant Aqueous Fraction","MCF-10A",37.5,1,0.7514,3,0.81675,"mean of 2 lowest concentrations (no 0 control)",91.9987756351393
+"Plant Aqueous Fraction","MCF-10A",37.5,2,0.7645,3,0.81675,"mean of 2 lowest concentrations (no 0 control)",93.6026936026936
+"Plant Aqueous Fraction","MCF-10A",37.5,3,0.7867,3,0.81675,"mean of 2 lowest concentrations (no 0 control)",96.3207835935109
+"Plant Aqueous Fraction","MCF-10A",18.75,1,0.8421,4,0.81675,"mean of 2 lowest concentrations (no 0 control)",103.103764921947
+"Plant Aqueous Fraction","MCF-10A",18.75,2,0.8136,4,0.81675,"mean of 2 lowest concentrations (no 0 control)",99.6143250688705
+"Plant Aqueous Fraction","MCF-10A",18.75,3,0.821,4,0.81675,"mean of 2 lowest concentrations (no 0 control)",100.52035506581
+"Plant Aqueous Fraction","MCF-10A",9.375,1,0.7842,5,0.81675,"mean of 2 lowest concentrations (no 0 control)",96.0146923783287
+"Plant Aqueous Fraction","MCF-10A",9.375,2,0.7113,5,0.81675,"mean of 2 lowest concentrations (no 0 control)",87.089072543618
+"Plant Aqueous Fraction","MCF-10A",9.375,3,0.6844,5,0.81675,"mean of 2 lowest concentrations (no 0 control)",83.7955310682583
+"Plant Aqueous Fraction","MCF-10A",4.6875,1,0.7576,6,0.81675,"mean of 2 lowest concentrations (no 0 control)",92.7578818487909
+"Plant Aqueous Fraction","MCF-10A",4.6875,2,0.7598,6,0.81675,"mean of 2 lowest concentrations (no 0 control)",93.0272421181512
+"Plant Aqueous Fraction","MCF-10A",4.6875,3,0.7855,6,0.81675,"mean of 2 lowest concentrations (no 0 control)",96.1738598102234
+"Plant Aqueous Fraction","MCF-10A",2.34375,1,0.8021,7,0.81675,"mean of 2 lowest concentrations (no 0 control)",98.2063054790328
+"Plant Aqueous Fraction","MCF-10A",2.34375,2,0.7166,7,0.81675,"mean of 2 lowest concentrations (no 0 control)",87.7379859198041
+"Plant Aqueous Fraction","MCF-10A",2.34375,3,0.7178,7,0.81675,"mean of 2 lowest concentrations (no 0 control)",87.8849097030915
+"Plant Aqueous Fraction","MCF-10A",1.171875,1,0.7736,8,0.81675,"mean of 2 lowest concentrations (no 0 control)",94.7168656259565
+"Plant Aqueous Fraction","MCF-10A",1.171875,2,0.7105,8,0.81675,"mean of 2 lowest concentrations (no 0 control)",86.9911233547597
+"Plant Aqueous Fraction","MCF-10A",1.171875,3,0.8014,8,0.81675,"mean of 2 lowest concentrations (no 0 control)",98.1205999387818
+"Plant Aqueous Fraction","MCF-10A",0.585938,1,0.7689,9,0.81675,"mean of 2 lowest concentrations (no 0 control)",94.1414141414141
+"Plant Aqueous Fraction","MCF-10A",0.585938,2,0.7113,9,0.81675,"mean of 2 lowest concentrations (no 0 control)",87.089072543618
+"Plant Aqueous Fraction","MCF-10A",0.585938,3,0.7566,9,0.81675,"mean of 2 lowest concentrations (no 0 control)",92.6354453627181
+"Plant Aqueous Fraction","MCF-10A",0.292969,1,0.7893,10,0.81675,"mean of 2 lowest concentrations (no 0 control)",96.6391184573003
+"Plant Aqueous Fraction","MCF-10A",0.292969,2,0.7201,10,0.81675,"mean of 2 lowest concentrations (no 0 control)",88.1665136210591
+"Plant Aqueous Fraction","MCF-10A",0.292969,3,0.7692,10,0.81675,"mean of 2 lowest concentrations (no 0 control)",94.178145087236
+"Plant Aqueous Fraction","MCF-10A",0.146484,1,0.8103,11,0.81675,"mean of 2 lowest concentrations (no 0 control)",99.2102846648301
+"Plant Aqueous Fraction","MCF-10A",0.146484,2,0.7742,11,0.81675,"mean of 2 lowest concentrations (no 0 control)",94.7903275176002
+"Plant Aqueous Fraction","MCF-10A",0.146484,3,0.8267,11,0.81675,"mean of 2 lowest concentrations (no 0 control)",101.218243036425
+"Plant Aqueous Fraction","MCF-10A",0.073242,1,0.7891,12,0.81675,"mean of 2 lowest concentrations (no 0 control)",96.6146311600857
+"Plant Aqueous Fraction","MCF-10A",0.073242,2,0.8501,12,0.81675,"mean of 2 lowest concentrations (no 0 control)",104.08325681053
+"Plant Aqueous Fraction","MCF-10A",0.073242,3,0.8501,12,0.81675,"mean of 2 lowest concentrations (no 0 control)",104.08325681053
+"Plant Ethyl Acetate Fraction","Vero",100,1,2.4005,1,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",124.70237837557
+"Plant Ethyl Acetate Fraction","Vero",100,2,1.599,1,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",83.0656542480887
+"Plant Ethyl Acetate Fraction","Vero",100,3,2.0898,1,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",108.561978891592
+"Plant Ethyl Acetate Fraction","Vero",50,1,1.4092,2,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",73.2058286218928
+"Plant Ethyl Acetate Fraction","Vero",50,2,1.2916,2,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",67.096684819782
+"Plant Ethyl Acetate Fraction","Vero",50,3,1.44,2,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",74.8058424748266
+"Plant Ethyl Acetate Fraction","Vero",25,1,1.7071,3,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",88.6812872838726
+"Plant Ethyl Acetate Fraction","Vero",25,2,1.5139,3,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",78.6448367518334
+"Plant Ethyl Acetate Fraction","Vero",25,3,1.7189,3,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",89.2942796041524
+"Plant Ethyl Acetate Fraction","Vero",12.5,1,1.6886,4,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",87.7202400020779
+"Plant Ethyl Acetate Fraction","Vero",12.5,2,1.4874,4,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",77.2682014562897
+"Plant Ethyl Acetate Fraction","Vero",12.5,3,1.7025,4,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",88.4423241759669
+"Plant Ethyl Acetate Fraction","Vero",6.25,1,1.711,5,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",88.8838864405752
+"Plant Ethyl Acetate Fraction","Vero",6.25,2,1.3919,5,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",72.3071195421605
+"Plant Ethyl Acetate Fraction","Vero",6.25,3,1.5841,5,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",82.2916215724811
+"Plant Ethyl Acetate Fraction","Vero",3.125,1,1.2913,6,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",67.0811002692664
+"Plant Ethyl Acetate Fraction","Vero",3.125,2,1.4722,6,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",76.4785842301665
+"Plant Ethyl Acetate Fraction","Vero",3.125,3,1.5043,6,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",78.1461311353345
+"Plant Ethyl Acetate Fraction","Vero",1.5625,1,1.5371,7,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",79.8500419917055
+"Plant Ethyl Acetate Fraction","Vero",1.5625,2,1.5319,7,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",79.5799097827687
+"Plant Ethyl Acetate Fraction","Vero",1.5625,3,1.5029,7,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",78.0734032329284
+"Plant Ethyl Acetate Fraction","Vero",0.78125,1,1.3184,8,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",68.4889046658413
+"Plant Ethyl Acetate Fraction","Vero",0.78125,2,1.6417,8,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",85.2838552714742
+"Plant Ethyl Acetate Fraction","Vero",0.78125,3,1.6788,8,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",87.2111446852354
+"Plant Ethyl Acetate Fraction","Vero",0.390625,1,1.6709,9,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",86.8007515216582
+"Plant Ethyl Acetate Fraction","Vero",0.390625,2,1.5146,9,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",78.6812007030364
+"Plant Ethyl Acetate Fraction","Vero",0.390625,3,1.4266,9,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",74.109732551797
+"Plant Ethyl Acetate Fraction","Vero",0.195313,1,1.7827,10,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",92.608594013801
+"Plant Ethyl Acetate Fraction","Vero",0.195313,2,1.7673,10,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",91.8085870873341
+"Plant Ethyl Acetate Fraction","Vero",0.195313,3,1.7016,10,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",88.3955705244201
+"Plant Ethyl Acetate Fraction","Vero",0.097656,1,1.8572,11,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",96.4787573918389
+"Plant Ethyl Acetate Fraction","Vero",0.097656,2,1.8641,11,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",96.8372020536974
+"Plant Ethyl Acetate Fraction","Vero",0.097656,3,1.745,11,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",90.6501354990086
+"Plant Ethyl Acetate Fraction","Vero",0.048828,1,2.0046,12,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",104.135966545165
+"Plant Ethyl Acetate Fraction","Vero",0.048828,2,2.0661,12,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",107.330799400861
+"Plant Ethyl Acetate Fraction","Vero",0.048828,3,2.0129,12,1.92498333333333,"mean of 2 lowest concentrations (no 0 control)",104.56713910943
+"Plant Ethyl Acetate Fraction","KAIMRC1",100,1,0.1444,1,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",9.66295643639446
+"Plant Ethyl Acetate Fraction","KAIMRC1",100,2,0.1875,1,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",12.5471214115233
+"Plant Ethyl Acetate Fraction","KAIMRC1",100,3,0.3226,1,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",21.5877406259062
+"Plant Ethyl Acetate Fraction","KAIMRC1",50,1,0.4268,2,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",28.56059423167
+"Plant Ethyl Acetate Fraction","KAIMRC1",50,2,0.3366,2,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",22.5245923579666
+"Plant Ethyl Acetate Fraction","KAIMRC1",50,3,0.3463,2,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",23.1736967723227
+"Plant Ethyl Acetate Fraction","KAIMRC1",25,1,0.8274,3,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",55.3679373647699
+"Plant Ethyl Acetate Fraction","KAIMRC1",25,2,0.7994,3,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",53.4942339006491
+"Plant Ethyl Acetate Fraction","KAIMRC1",25,3,0.8548,3,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",57.2014900403738
+"Plant Ethyl Acetate Fraction","KAIMRC1",12.5,1,0.8653,4,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",57.9041288394192
+"Plant Ethyl Acetate Fraction","KAIMRC1",12.5,2,0.876,4,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",58.6201512346368
+"Plant Ethyl Acetate Fraction","KAIMRC1",12.5,3,0.8918,4,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",59.6774553322478
+"Plant Ethyl Acetate Fraction","KAIMRC1",6.25,1,0.8435,5,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",56.4453168566394
+"Plant Ethyl Acetate Fraction","KAIMRC1",6.25,2,0.938,5,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",62.7690660480471
+"Plant Ethyl Acetate Fraction","KAIMRC1",6.25,3,1.1077,5,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",74.1250474002364
+"Plant Ethyl Acetate Fraction","KAIMRC1",3.125,1,1.1308,6,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",75.6708527581361
+"Plant Ethyl Acetate Fraction","KAIMRC1",3.125,2,1.2512,6,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",83.7277776538556
+"Plant Ethyl Acetate Fraction","KAIMRC1",3.125,3,1.0443,6,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",69.88244741362
+"Plant Ethyl Acetate Fraction","KAIMRC1",1.5625,1,1.354,7,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",90.6069460864134
+"Plant Ethyl Acetate Fraction","KAIMRC1",1.5625,2,1.3375,7,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",89.5027994021994
+"Plant Ethyl Acetate Fraction","KAIMRC1",1.5625,3,1.2585,7,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",84.2162789141442
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.78125,1,1.6852,8,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",112.770181347728
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.78125,2,1.3345,8,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",89.302045459615
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.78125,3,1.5133,8,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",101.266980437644
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.390625,1,1.3153,9,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",88.017220227075
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.390625,2,1.2616,9,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",84.4237246548148
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.390625,3,1.3161,9,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",88.0707546117642
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.195313,1,1.4754,10,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",98.7307889629944
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.195313,2,1.4973,10,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",100.19629274386
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.195313,3,1.5299,10,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",102.377818919944
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.097656,1,1.3634,11,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",91.2359751065111
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.097656,2,1.4638,11,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",97.9545403850015
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.097656,3,1.5778,11,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",105.583190203208
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.048828,1,1.3968,12,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",93.4710356672838
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.048828,2,1.5496,12,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",103.696103142915
+"Plant Ethyl Acetate Fraction","KAIMRC1",0.048828,3,1.6148,12,1.49436666666667,"mean of 2 lowest concentrations (no 0 control)",108.059155495082
+"Plant Ethyl Acetate Fraction","MCF-10A",100,1,0.4931,1,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",59.6491935483871
+"Plant Ethyl Acetate Fraction","MCF-10A",100,2,0.4524,1,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",54.7258064516129
+"Plant Ethyl Acetate Fraction","MCF-10A",100,3,0.4131,1,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",49.9717741935484
+"Plant Ethyl Acetate Fraction","MCF-10A",50,1,0.5622,2,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",68.008064516129
+"Plant Ethyl Acetate Fraction","MCF-10A",50,2,0.5605,2,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",67.8024193548387
+"Plant Ethyl Acetate Fraction","MCF-10A",50,3,0.4952,2,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",59.9032258064516
+"Plant Ethyl Acetate Fraction","MCF-10A",25,1,0.653,3,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",78.991935483871
+"Plant Ethyl Acetate Fraction","MCF-10A",25,2,0.6415,3,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",77.6008064516129
+"Plant Ethyl Acetate Fraction","MCF-10A",25,3,0.6402,3,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",77.4435483870968
+"Plant Ethyl Acetate Fraction","MCF-10A",12.5,1,0.7428,4,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",89.8548387096774
+"Plant Ethyl Acetate Fraction","MCF-10A",12.5,2,0.6917,4,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",83.6733870967742
+"Plant Ethyl Acetate Fraction","MCF-10A",12.5,3,0.7476,4,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",90.4354838709677
+"Plant Ethyl Acetate Fraction","MCF-10A",6.25,1,0.7703,5,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",93.1814516129032
+"Plant Ethyl Acetate Fraction","MCF-10A",6.25,2,0.6623,5,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",80.116935483871
+"Plant Ethyl Acetate Fraction","MCF-10A",6.25,3,0.7568,5,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",91.5483870967742
+"Plant Ethyl Acetate Fraction","MCF-10A",3.125,1,0.8109,6,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",98.0927419354839
+"Plant Ethyl Acetate Fraction","MCF-10A",3.125,2,0.7378,6,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",89.25
+"Plant Ethyl Acetate Fraction","MCF-10A",3.125,3,0.7686,6,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",92.9758064516129
+"Plant Ethyl Acetate Fraction","MCF-10A",1.5625,1,0.8527,7,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",103.149193548387
+"Plant Ethyl Acetate Fraction","MCF-10A",1.5625,2,0.7236,7,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",87.5322580645161
+"Plant Ethyl Acetate Fraction","MCF-10A",1.5625,3,0.7817,7,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",94.5604838709677
+"Plant Ethyl Acetate Fraction","MCF-10A",0.78125,1,0.7889,8,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",95.4314516129032
+"Plant Ethyl Acetate Fraction","MCF-10A",0.78125,2,0.7594,8,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",91.8629032258064
+"Plant Ethyl Acetate Fraction","MCF-10A",0.78125,3,0.8042,8,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",97.2822580645161
+"Plant Ethyl Acetate Fraction","MCF-10A",0.390625,1,0.7995,9,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",96.7137096774194
+"Plant Ethyl Acetate Fraction","MCF-10A",0.390625,2,0.7377,9,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",89.2379032258065
+"Plant Ethyl Acetate Fraction","MCF-10A",0.390625,3,0.8177,9,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",98.9153225806452
+"Plant Ethyl Acetate Fraction","MCF-10A",0.195313,1,0.7609,10,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",92.0443548387097
+"Plant Ethyl Acetate Fraction","MCF-10A",0.195313,2,0.7685,10,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",92.9637096774193
+"Plant Ethyl Acetate Fraction","MCF-10A",0.195313,3,0.7985,10,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",96.5927419354839
+"Plant Ethyl Acetate Fraction","MCF-10A",0.097656,1,0.7853,11,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",94.9959677419355
+"Plant Ethyl Acetate Fraction","MCF-10A",0.097656,2,0.7511,11,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",90.8588709677419
+"Plant Ethyl Acetate Fraction","MCF-10A",0.097656,3,0.8297,11,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",100.366935483871
+"Plant Ethyl Acetate Fraction","MCF-10A",0.048828,1,0.8128,12,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",98.3225806451613
+"Plant Ethyl Acetate Fraction","MCF-10A",0.048828,2,0.8223,12,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",99.4717741935484
+"Plant Ethyl Acetate Fraction","MCF-10A",0.048828,3,0.9588,12,0.826666666666667,"mean of 2 lowest concentrations (no 0 control)",115.983870967742
+"Plant Chloroform Fraction","Vero",90,1,0.4091,1,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",22.0019181986859
+"Plant Chloroform Fraction","Vero",90,2,0.1791,1,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",9.63222573792386
+"Plant Chloroform Fraction","Vero",90,3,0.1579,1,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",8.49206278067101
+"Plant Chloroform Fraction","Vero",45,1,1.4821,2,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",79.7092225917195
+"Plant Chloroform Fraction","Vero",45,2,1.566,2,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",84.2214712763192
+"Plant Chloroform Fraction","Vero",45,3,1.6301,2,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",87.6688507838621
+"Plant Chloroform Fraction","Vero",22.5,1,1.5521,3,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",83.4739116015166
+"Plant Chloroform Fraction","Vero",22.5,2,1.2256,3,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",65.9143264343913
+"Plant Chloroform Fraction","Vero",22.5,3,1.7322,3,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",93.159918611009
+"Plant Chloroform Fraction","Vero",11.25,1,1.5877,4,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",85.3885248693563
+"Plant Chloroform Fraction","Vero",11.25,2,1.307,4,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",70.2921219400697
+"Plant Chloroform Fraction","Vero",11.25,3,1.6908,4,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",90.9333739680719
+"Plant Chloroform Fraction","Vero",5.625,1,1.3971,5,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",75.1378145083944
+"Plant Chloroform Fraction","Vero",5.625,2,1.3298,5,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",71.5183349318323
+"Plant Chloroform Fraction","Vero",5.625,3,0.9393,5,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",50.516748384321
+"Plant Chloroform Fraction","Vero",2.8125,1,1.2081,6,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",64.973154181942
+"Plant Chloroform Fraction","Vero",2.8125,2,1.4412,6,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",77.5095685845666
+"Plant Chloroform Fraction","Vero",2.8125,3,1.6059,6,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",86.3673440119036
+"Plant Chloroform Fraction","Vero",1.40625,1,1.5915,7,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",85.5928937013168
+"Plant Chloroform Fraction","Vero",1.40625,2,1.4961,7,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",80.4621603936789
+"Plant Chloroform Fraction","Vero",1.40625,3,1.5721,7,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",84.5495370328873
+"Plant Chloroform Fraction","Vero",0.703125,1,1.256,8,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",67.5492770900747
+"Plant Chloroform Fraction","Vero",0.703125,2,1.3946,8,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",75.003361329473
+"Plant Chloroform Fraction","Vero",0.703125,3,1.6237,8,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",87.3246506458234
+"Plant Chloroform Fraction","Vero",0.351563,1,1.7351,9,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",93.3158842985578
+"Plant Chloroform Fraction","Vero",0.351563,2,2.0447,9,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",109.966565976175
+"Plant Chloroform Fraction","Vero",0.351563,3,1.5563,9,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",83.6997929421045
+"Plant Chloroform Fraction","Vero",0.175781,1,1.7989,10,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",96.74712942463
+"Plant Chloroform Fraction","Vero",0.175781,2,1.7391,10,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",93.5310093848319
+"Plant Chloroform Fraction","Vero",0.175781,3,1.7766,10,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",95.5478070686518
+"Plant Chloroform Fraction","Vero",0.087891,1,1.8035,11,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",96.9945232738453
+"Plant Chloroform Fraction","Vero",0.087891,2,1.7643,11,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",94.8862974283589
+"Plant Chloroform Fraction","Vero",0.087891,3,1.6336,11,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",87.8570852343519
+"Plant Chloroform Fraction","Vero",0.043945,1,2.0012,12,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",107.627080662944
+"Plant Chloroform Fraction","Vero",0.043945,2,1.9378,12,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",104.217348045499
+"Plant Chloroform Fraction","Vero",0.043945,3,2.0159,12,1.85938333333333,"mean of 2 lowest concentrations (no 0 control)",108.417665355001
+"Plant Chloroform Fraction","KAIMRC1",90,1,0.145,1,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",9.76935342601118
+"Plant Chloroform Fraction","KAIMRC1",90,2,0.1815,1,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",12.2285354953174
+"Plant Chloroform Fraction","KAIMRC1",90,3,0.1237,1,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",8.33426909515575
+"Plant Chloroform Fraction","KAIMRC1",45,1,0.6679,2,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",44.9996631257439
+"Plant Chloroform Fraction","KAIMRC1",45,2,0.8569,2,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",57.7335100051654
+"Plant Chloroform Fraction","KAIMRC1",45,3,0.9233,2,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",62.2072001257664
+"Plant Chloroform Fraction","KAIMRC1",22.5,1,1.1044,3,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",74.4087856805983
+"Plant Chloroform Fraction","KAIMRC1",22.5,2,1.3351,3,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",89.9521638556382
+"Plant Chloroform Fraction","KAIMRC1",22.5,3,1.2997,3,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",87.5670941226672
+"Plant Chloroform Fraction","KAIMRC1",11.25,1,1.3853,4,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",93.3343813865744
+"Plant Chloroform Fraction","KAIMRC1",11.25,2,1.4532,4,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",97.9091337839962
+"Plant Chloroform Fraction","KAIMRC1",11.25,3,1.4416,4,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",97.1275855099153
+"Plant Chloroform Fraction","KAIMRC1",5.625,1,1.2637,5,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",85.1415994789678
+"Plant Chloroform Fraction","KAIMRC1",5.625,2,1.4146,5,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",95.3084645271408
+"Plant Chloroform Fraction","KAIMRC1",5.625,3,1.4044,5,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",94.6212410447594
+"Plant Chloroform Fraction","KAIMRC1",2.8125,1,1.4582,6,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",98.2460080400656
+"Plant Chloroform Fraction","KAIMRC1",2.8125,2,1.4001,6,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",94.3315291845397
+"Plant Chloroform Fraction","KAIMRC1",2.8125,3,1.379,6,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",92.9099198239271
+"Plant Chloroform Fraction","KAIMRC1",1.40625,1,1.3805,7,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",93.0109821007479
+"Plant Chloroform Fraction","KAIMRC1",1.40625,2,1.3573,7,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",91.4478855525861
+"Plant Chloroform Fraction","KAIMRC1",1.40625,3,1.4223,7,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",95.8272508814876
+"Plant Chloroform Fraction","KAIMRC1",0.703125,1,1.6515,8,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",111.269566779707
+"Plant Chloroform Fraction","KAIMRC1",0.703125,2,1.3242,8,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",89.217777977407
+"Plant Chloroform Fraction","KAIMRC1",0.703125,3,1.4752,8,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",99.3913805107014
+"Plant Chloroform Fraction","KAIMRC1",0.351563,1,1.312,9,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",88.3958047925978
+"Plant Chloroform Fraction","KAIMRC1",0.351563,2,1.2853,9,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",86.5968962651874
+"Plant Chloroform Fraction","KAIMRC1",0.351563,3,1.2756,9,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",85.9433602084129
+"Plant Chloroform Fraction","KAIMRC1",0.175781,1,1.4722,10,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",99.1892559570598
+"Plant Chloroform Fraction","KAIMRC1",0.175781,2,1.4858,10,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",100.105553933568
+"Plant Chloroform Fraction","KAIMRC1",0.175781,3,1.3117,10,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",88.3755923372336
+"Plant Chloroform Fraction","KAIMRC1",0.087891,1,1.3736,11,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",92.5460956273722
+"Plant Chloroform Fraction","KAIMRC1",0.087891,2,1.458,11,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",98.2325330698228
+"Plant Chloroform Fraction","KAIMRC1",0.087891,3,1.5014,11,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",101.156601612505
+"Plant Chloroform Fraction","KAIMRC1",0.043945,1,1.5264,12,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",102.840972892852
+"Plant Chloroform Fraction","KAIMRC1",0.043945,2,1.5204,12,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",102.436723785568
+"Plant Chloroform Fraction","KAIMRC1",0.043945,3,1.5256,12,1.48423333333333,"mean of 2 lowest concentrations (no 0 control)",102.78707301188
+"Plant Chloroform Fraction","MCF-10A",90,1,0.5367,1,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",66.0215274218349
+"Plant Chloroform Fraction","MCF-10A",90,2,0.417,1,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",51.2967708867248
+"Plant Chloroform Fraction","MCF-10A",90,3,0.383,1,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",47.1143003587904
+"Plant Chloroform Fraction","MCF-10A",45,1,0.4968,2,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",61.1132752434649
+"Plant Chloroform Fraction","MCF-10A",45,2,0.5372,2,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",66.0830343413634
+"Plant Chloroform Fraction","MCF-10A",45,3,0.4111,2,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",50.5709892362891
+"Plant Chloroform Fraction","MCF-10A",22.5,1,0.5976,3,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",73.5130702203998
+"Plant Chloroform Fraction","MCF-10A",22.5,2,0.6306,3,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",77.5725269092773
+"Plant Chloroform Fraction","MCF-10A",22.5,3,0.5621,3,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",69.1460789338801
+"Plant Chloroform Fraction","MCF-10A",11.25,1,0.683,4,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",84.0184520758585
+"Plant Chloroform Fraction","MCF-10A",11.25,2,0.7032,4,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",86.5033316248078
+"Plant Chloroform Fraction","MCF-10A",11.25,3,0.7474,4,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",91.9405433111225
+"Plant Chloroform Fraction","MCF-10A",5.625,1,0.6904,5,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",84.9287544848795
+"Plant Chloroform Fraction","MCF-10A",5.625,2,0.6608,5,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",81.2875448487955
+"Plant Chloroform Fraction","MCF-10A",5.625,3,0.7015,5,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",86.2942080984111
+"Plant Chloroform Fraction","MCF-10A",2.8125,1,0.7867,6,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",96.7749871860584
+"Plant Chloroform Fraction","MCF-10A",2.8125,2,0.7232,6,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",88.9636084059457
+"Plant Chloroform Fraction","MCF-10A",2.8125,3,0.6993,6,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",86.0235776524859
+"Plant Chloroform Fraction","MCF-10A",1.40625,1,0.8212,7,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",101.018964633521
+"Plant Chloroform Fraction","MCF-10A",1.40625,2,0.715,7,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",87.9548949256791
+"Plant Chloroform Fraction","MCF-10A",1.40625,3,0.7598,7,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",93.465914915428
+"Plant Chloroform Fraction","MCF-10A",0.703125,1,0.7852,8,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",96.5904664274731
+"Plant Chloroform Fraction","MCF-10A",0.703125,2,0.7491,8,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",92.1496668375192
+"Plant Chloroform Fraction","MCF-10A",0.703125,3,0.7626,8,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",93.8103536647873
+"Plant Chloroform Fraction","MCF-10A",0.351563,1,0.7858,9,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",96.6642747309072
+"Plant Chloroform Fraction","MCF-10A",0.351563,2,0.7356,9,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",90.4889800102512
+"Plant Chloroform Fraction","MCF-10A",0.351563,3,0.7625,9,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",93.7980522808816
+"Plant Chloroform Fraction","MCF-10A",0.175781,1,0.7837,10,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",96.4059456688877
+"Plant Chloroform Fraction","MCF-10A",0.175781,2,0.7304,10,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",89.8493080471553
+"Plant Chloroform Fraction","MCF-10A",0.175781,3,0.7614,10,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",93.662737057919
+"Plant Chloroform Fraction","MCF-10A",0.087891,1,0.7496,11,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",92.2111737570477
+"Plant Chloroform Fraction","MCF-10A",0.087891,2,0.7578,11,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",93.2198872373142
+"Plant Chloroform Fraction","MCF-10A",0.087891,3,0.7988,11,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",98.2634546386468
+"Plant Chloroform Fraction","MCF-10A",0.043945,1,0.7483,12,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",92.0512557662737
+"Plant Chloroform Fraction","MCF-10A",0.043945,2,0.8445,12,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",103.885187083547
+"Plant Chloroform Fraction","MCF-10A",0.043945,3,0.9785,12,0.812916666666667,"mean of 2 lowest concentrations (no 0 control)",120.369041517171

@@ -4,7 +4,18 @@ suppressPackageStartupMessages({
   library(readxl); library(dplyr); library(tidyr); library(drc)
 })
 
-DATA_FILE <- file.path(ROOT, "plant_results.xlsx")
+# Data file: drop your .xlsx into <repo>/data/ (any file name). Fallback: plant_results.xlsx in the repo root.
+find_data_file <- function() {
+  f <- list.files(file.path(ROOT, "data"), pattern = "\\.xlsx$", full.names = TRUE, ignore.case = TRUE)
+  f <- f[!grepl("^~\\$", basename(f))]            # ignore Excel lock files
+  if (!length(f) && file.exists(file.path(ROOT, "plant_results.xlsx"))) f <- file.path(ROOT, "plant_results.xlsx")
+  if (!length(f)) stop("No .xlsx found. Put your data file in the 'data' folder: ", file.path(ROOT, "data"), call. = FALSE)
+  if (length(f) > 1) { f <- f[order(file.mtime(f), decreasing = TRUE)]
+    warning("Several .xlsx files in data/; using the newest: ", basename(f[1]), call. = FALSE) }
+  f[1]
+}
+DATA_FILE <- find_data_file()
+message("Using data file: ", DATA_FILE)
 OUT_DIR   <- file.path(ROOT, "outputs")
 RUN_DATE  <- format(Sys.Date(), "%Y-%m-%d")
 dir.create(OUT_DIR, showWarnings = FALSE)

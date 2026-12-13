@@ -30,14 +30,18 @@ scale_cl <- list(scale_colour_manual(values = COL, name = NULL), scale_shape_man
 
 # 1. dose-response curves: mean +- SEM, fitted 4PL, 50% line (0 ug/ml controls are not on the log axis)
 sd_ <- stats |> filter(conc > 0)
+# series where no curve could be fitted: connect the means with a dotted line so they stay visible
+fitted_keys <- unique(paste(curves$compound, curves$cell_line))
+nofit <- sd_ |> filter(!paste(compound, cell_line) %in% fitted_keys) |> arrange(compound, cell_line, conc)
 p1 <- ggplot() +
   geom_hline(yintercept = 50, linetype = "22", colour = "#9c9c9c", linewidth = 0.4) +
   geom_line(data = curves, aes(conc, fitted_viability, colour = cell_line), linewidth = 0.8) +
+  geom_line(data = nofit, aes(conc, mean_viability, colour = cell_line), linewidth = 0.6, linetype = "13") +
   geom_errorbar(data = sd_, aes(conc, ymin = mean_viability - sem_viability, ymax = mean_viability + sem_viability, colour = cell_line), width = 0.06, linewidth = 0.4) +
   geom_point(data = sd_, aes(conc, mean_viability, colour = cell_line, shape = cell_line), size = 2) +
   scale_x_log10(labels = function(x) format(x, scientific = FALSE, drop0trailing = TRUE)) + scale_cl +
   facet_wrap(~ compound, scales = "free_x", ncol = 2, labeller = as_labeller(short)) +
-  labs(title = "Dose-response curves by cell line", subtitle = "Mean ± SEM of 3 replicates with fitted 4-parameter log-logistic curve; dashed line = 50% viability",
+  labs(title = "Dose-response curves by cell line", subtitle = "Mean ± SEM of 3 replicates with fitted 4-parameter log-logistic curve; dashed line = 50% viability;\ndotted = no curve could be fitted (means joined)",
        x = "Concentration (µg/ml, log scale)", y = "Viability (% of reference)") + th
 save_png(p1, "dose_response_curves", 10, 10)
 

@@ -1,4 +1,5 @@
-plant_results.xlsx
+data/*.xlsx
 *.xlsx
 .Rhistory
 .RData
+release/
