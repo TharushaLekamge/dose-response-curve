@@ -18,8 +18,18 @@ For just the percentage-inhibition analysis there is one standalone script that 
 plot to `outputs/<date>/`.
 On Linux/macOS `./run_all.sh` also works.
 
-Each numbered folder holds one analysis (`run.R`); shared code is in `R/common.R`.
-Outputs go to `outputs/<YYYY-MM-DD>/`, named `<analysis>_<name>_<YYYY-MM-DD>.<ext>`.
+Each numbered folder holds one analysis (`run.R`); code shared by analyses 1-6 is in `R/common.R`.
+The graph scripts (`07_plots/run.R`, `08_inhibition_curves/run.R`) and `percentage_inhibition.R` are self-contained:
+each can be read and reviewed as a single file. 07 and 08 read the CSV results of the earlier analyses, so run those first.
+Outputs go to `outputs/<YYYY-MM-DD>/`, named `<analysis>_<name>_<YYYY-MM-DD>.<ext>`; the graph scripts read the newest
+results found in any date folder.
+
+## What is in the repository
+
+Only code and documentation are tracked in git. **Your data and the results are not**: `data/*` (except `data/README.txt`)
+and `outputs/` are git-ignored, so they stay on your machine. `RESULTS.md` is a written summary of one earlier run
+(2026-12-08), kept as an example; regenerate the numbers by running the pipeline on your own data.
+`make_release.sh` builds a code-only zip in `release/` (also git-ignored).
 
 | Folder | Analysis |
 |---|---|

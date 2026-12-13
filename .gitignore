@@ -3,3 +3,8 @@ data/*.xlsx
 .Rhistory
 .RData
 release/
+
+# Data and results stay local (not tracked in git)
+outputs/
+data/*
+!data/README.txt
