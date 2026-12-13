@@ -30,19 +30,24 @@ COMPOUND_ORDER <- c("Doxorubicin",
 CELL_LINES     <- c("Vero", "KAIMRC1", "MCF-10A")
 
 # Output files are named <analysis>_<name>_<YYYY-MM-DD>.<ext>
+# and are saved in a folder for the run date: outputs/<YYYY-MM-DD>/
 out_path <- function(analysis, name, ext = "csv") {
-  file.path(OUT_DIR, sprintf("%s_%s_%s.%s", analysis, name, RUN_DATE, ext))
+  day_dir <- file.path(OUT_DIR, RUN_DATE)
+  dir.create(day_dir, showWarnings = FALSE, recursive = TRUE)
+  file.path(day_dir, sprintf("%s_%s_%s.%s", analysis, name, RUN_DATE, ext))
 }
 
 
 # ---- Step 1: load the results of the earlier analyses -----------------------
 # Read the most recent output file for a given analysis step
 read_latest_output <- function(analysis, name) {
-  matching_files <- Sys.glob(file.path(OUT_DIR, sprintf("%s_%s_*.csv", analysis, name)))
+  pattern        <- sprintf("^%s_%s_[0-9-]+\\.csv$", analysis, name)
+  matching_files <- list.files(OUT_DIR, pattern = pattern, recursive = TRUE, full.names = TRUE)
   if (length(matching_files) == 0) {
     stop("Missing output ", analysis, "_", name, " - run that analysis first.")
   }
-  newest_file <- sort(matching_files, decreasing = TRUE)[1]   # dates sort alphabetically
+  run_dates   <- sub(".*_([0-9-]+)\\.csv$", "\\1", basename(matching_files))
+  newest_file <- matching_files[order(run_dates, decreasing = TRUE)][1]
   read.csv(newest_file, check.names = FALSE)
 }
 

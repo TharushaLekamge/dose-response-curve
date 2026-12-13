@@ -10,12 +10,16 @@ Cancer line = KAIMRC1; normal comparators = MCF-10A (primary) and Vero (secondar
 3. One-time: `Rscript install_packages.R` (installs readxl, dplyr, tidyr, drc, ggplot2).
 4. `Rscript run_all.R` (or open `run_all.R` in RStudio and click Source).
 
-Results appear in `outputs/`. Single analyses can be run alone, e.g. `Rscript 03_dose_response_fits/run.R`
+Results appear in `outputs/<date>/` (one folder per run date). Single analyses can be run alone, e.g. `Rscript 03_dose_response_fits/run.R`
 (analyses 7-8 need the earlier ones to have run). Conda users: `conda env create -f environment.yml`.
+For just the percentage-inhibition analysis there is one standalone script that needs nothing else
+(no other scripts or outputs): `Rscript percentage_inhibition.R` (reads the `.xlsx` in `data/`, or pass a path:
+`Rscript percentage_inhibition.R my_file.xlsx`). It writes per-well inhibition, a mean/SD/SEM summary, IC50s and the
+plot to `outputs/<date>/`.
 On Linux/macOS `./run_all.sh` also works.
 
 Each numbered folder holds one analysis (`run.R`); shared code is in `R/common.R`.
-Outputs go to `outputs/`, named `<analysis>_<name>_<YYYY-MM-DD>.<ext>`.
+Outputs go to `outputs/<YYYY-MM-DD>/`, named `<analysis>_<name>_<YYYY-MM-DD>.<ext>`.
 
 | Folder | Analysis |
 |---|---|

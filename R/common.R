@@ -86,9 +86,19 @@ OUT_DIR  <- file.path(ROOT, "outputs")
 RUN_DATE <- format(Sys.Date(), "%Y-%m-%d")
 dir.create(OUT_DIR, showWarnings = FALSE)
 
-# Every output file is named <analysis>_<name>_<YYYY-MM-DD>.<ext>
+# Every output file is saved in a folder for the run date: outputs/<YYYY-MM-DD>/<analysis>_<name>_<YYYY-MM-DD>.<ext>
 out_path <- function(analysis, name, ext = "csv") {
-  file.path(OUT_DIR, sprintf("%s_%s_%s.%s", analysis, name, RUN_DATE, ext))
+  day_dir <- file.path(OUT_DIR, RUN_DATE)
+  dir.create(day_dir, showWarnings = FALSE, recursive = TRUE)
+  file.path(day_dir, sprintf("%s_%s_%s.%s", analysis, name, RUN_DATE, ext))
+}
+
+# Newest saved output file (any date folder) for an analysis step; NA if there is none
+find_latest_output <- function(analysis, name, ext = "csv") {
+  pattern <- sprintf("^%s_%s_[0-9-]+\\.%s$", analysis, name, ext)
+  files <- list.files(OUT_DIR, pattern = pattern, recursive = TRUE, full.names = TRUE)
+  if (length(files) == 0) return(NA_character_)
+  files[order(sub(".*_([0-9-]+)\\.[a-z]+$", "\\1", basename(files)), decreasing = TRUE)][1]
 }
 
 # Write a data frame to a dated CSV in the outputs folder
